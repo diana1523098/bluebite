@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sucursales - BlueBite</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="index.html">BlueBite</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+                <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+                <li class="nav-item"><a class="nav-link active" href="sucursales.html">Sucursales</a></li>
+                <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ENCABEZADO -->
+<header class="bg-primary text-white py-5">
+    <div class="container text-center">
+        <h1 class="fw-bold display-4 mb-3">Nuestras Sucursales</h1>
+        <p class="lead">Encontrá tu BlueBite más cercano y vení a visitarnos</p>
+    </div>
+</header>
+
+<!-- LISTA DE SUCURSALES -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Sucursal 1 -->
+            <div class="col-md-4">
+                <div class="card location-card h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-geo-alt-fill text-primary fs-4 me-2"></i>
+                            <h4 class="fw-bold text-primary mb-0">BlueBite Centro</h4>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-map-fill text-muted me-2"></i>Av. Principal 123, CABA</p>
+                        <p class="mb-2"><i class="bi bi-clock-fill text-muted me-2"></i>Lun-Dom: 11:00 - 23:00</p>
+                        <p class="mb-3"><i class="bi bi-telephone-fill text-muted me-2"></i>+54 11 1234-5678</p>
+                        <div class="mt-auto">
+                            <a href="#" class="btn btn-primary w-100">
+                                <i class="bi bi-map me-2"></i>Ver en mapa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sucursal 2 -->
+            <div class="col-md-4">
+                <div class="card location-card h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-geo-alt-fill text-primary fs-4 me-2"></i>
+                            <h4 class="fw-bold text-primary mb-0">BlueBite Palermo</h4>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-map-fill text-muted me-2"></i>Godoy Cruz 1500, Palermo</p>
+                        <p class="mb-2"><i class="bi bi-clock-fill text-muted me-2"></i>Lun-Dom: 11:00 - 00:00</p>
+                        <p class="mb-3"><i class="bi bi-telephone-fill text-muted me-2"></i>+54 11 2345-6789</p>
+                        <div class="mt-auto">
+                            <a href="#" class="btn btn-primary w-100">
+                                <i class="bi bi-map me-2"></i>Ver en mapa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sucursal 3 -->
+            <div class="col-md-4">
+                <div class="card location-card h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-geo-alt-fill text-primary fs-4 me-2"></i>
+                            <h4 class="fw-bold text-primary mb-0">BlueBite Belgrano</h4>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-map-fill text-muted me-2"></i>Av. Cabildo 2300, Belgrano</p>
+                        <p class="mb-2"><i class="bi bi-clock-fill text-muted me-2"></i>Lun-Dom: 11:00 - 23:30</p>
+                        <p class="mb-3"><i class="bi bi-telephone-fill text-muted me-2"></i>+54 11 3456-7890</p>
+                        <div class="mt-auto">
+                            <a href="#" class="btn btn-primary w-100">
+                                <i class="bi bi-map me-2"></i>Ver en mapa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MAPA -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="fw-bold mb-4 text-primary text-center">Encontrános Fácilmente</h2>
+        <div class="row">
+            <div class="col-12">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-0">
+                        <div class="ratio ratio-16x9">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26270.19180064427!2d-58.43142329453124!3d-34.60373889999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca8e6e4bcf1d%3A0xcdc58e6e92444849!2sObelisco%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1700170000000!5m2!1ses!2sar" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p class="mb-0">© 2025 BlueBite - Todos los derechos reservados</p>
+                <p class="mb-0 small">Desarrollo Web - [Tu Nombre] - Comisión X - 2025</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <a href="#" class="text-white mx-2 fs-5"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white mx-2 fs-5"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white mx-2 fs-5"><i class="bi bi-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

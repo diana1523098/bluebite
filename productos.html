@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - BlueBite</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<!-- NAVBAR UNIFICADO -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="index.html">BlueBite</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link active" href="productos.html">Productos</a></li>
+                <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+                <li class="nav-item"><a class="nav-link" href="sucursales.html">Sucursales</a></li>
+                <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ENCABEZADO -->
+<header class="bg-primary text-white py-5">
+    <div class="container text-center">
+        <h1 class="fw-bold display-4 mb-3">Nuestro Menú</h1>
+        <p class="lead">Descubrí nuestras hamburguesas artesanales y combos irresistibles</p>
+    </div>
+</header>
+
+<!-- HAMBURGUESAS -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="fw-bold mb-4 text-primary text-center">Hamburguesas</h2>
+        <div class="row g-4">
+            
+            <!-- Producto 1 -->
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="card-img-top" alt="Blue Classic">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Blue Classic</h5>
+                        <p class="text-muted">Carne 120g, queso cheddar, lechuga fresca, tomate y salsa BlueBite especial.</p>
+                        <p class="fw-bold text-primary h5">$4.500</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 (CAMBIADO A JPG LOCAL) -->
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="img/double-monster.jpg" class="card-img-top" alt="Double Monster">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Double Monster</h5>
+                        <p class="text-muted">Doble carne 120g, doble cheddar, bacon crocante, cebolla caramelizada.</p>
+                        <p class="fw-bold text-primary h5">$5.900</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 (CAMBIADO A JPG LOCAL) -->
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="img/blue-veggie.jpg" class="card-img-top" alt="Blue Veggie">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Blue Veggie</h5>
+                        <p class="text-muted">Medallón de lentejas y garbanzos, queso vegetal, rúcula, tomate seco.</p>
+                        <p class="fw-bold text-primary h5">$4.800</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- COMBOS -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="fw-bold mb-4 text-primary text-center">Combos</h2>
+        <div class="row g-4">
+
+            <!-- Combo 1 -->
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9" class="card-img-top" alt="Combo Classic">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Combo Classic</h5>
+                        <p class="text-muted">Blue Classic + papas medianas + gaseosa 500ml a elección.</p>
+                        <p class="fw-bold text-primary h5">$6.500</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combo 2 -->
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b" class="card-img-top" alt="Combo Monster XL">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Combo Monster XL</h5>
+                        <p class="text-muted">Double Monster + papas grandes + bebida grande + postre.</p>
+                        <p class="fw-bold text-primary h5">$8.200</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combo 3 -->
+            <div class="col-md-4">
+                <div class="card product-card h-100">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add" class="card-img-top" alt="Combo Veggie">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Combo Veggie</h5>
+                        <p class="text-muted">Blue Veggie + papas medianas + limonada natural 500ml.</p>
+                        <p class="fw-bold text-primary h5">$7.000</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p class="mb-0">© 2025 BlueBite - Todos los derechos reservados</p>
+                <p class="mb-0 small">Desarrollo Web - [Tu Nombre] - Comisión X - 2025</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <a href="#" class="text-white mx-2 fs-5"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white mx-2 fs-5"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white mx-2 fs-5"><i class="bi bi-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
